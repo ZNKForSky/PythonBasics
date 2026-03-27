@@ -73,3 +73,18 @@ raw_str2_new = raw_str2.replace(sub_str2, "")
 print(raw_str2_new)
 # 原字符串与替换后字符串的长度差，除以子串长度，即出现次数
 print((len(raw_str2)-len(raw_str2_new))//len(sub_str2))
+
+# 思路三：find() + 切片
+print("="*36)
+raw_str3 = "hello world,hello python,hello java,hello c++,hello c#"
+sub_str3 = "hello"
+count = 0
+while True:
+    index = raw_str3.find(sub_str3)
+    print(f"index: {index}")
+    if index == -1:
+        break
+    count += 1
+    raw_str3 = raw_str3[index+len(sub_str3):]
+    print(f"raw_str3: {raw_str3}")
+print(count)
