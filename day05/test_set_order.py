@@ -20,7 +20,7 @@ print(f"s2 = {s2}")
 # 3. 字符串（明显无序）
 print("\n3. 字符串（明显不按插入顺序）")
 s3 = {"banana", "apple", "zebra", "cat", "dog"}
-print(f"插入顺序: banana, apple, zebra, cat, dog")
+print("插入顺序: banana, apple, zebra, cat, dog")
 print(f"实际顺序: {s3}")
 
 # 4. 负数和正数混合

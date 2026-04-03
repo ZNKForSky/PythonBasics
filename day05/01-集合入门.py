@@ -141,7 +141,7 @@ for item in s:
 # print(f"集合 {s8} 不支持索引访问")
 
 # print()
-
+  
 # 四、集合的增加操作
 print("=" * 36)
 print("四、集合的增加操作")
@@ -149,23 +149,23 @@ print("=" * 36)
 
 # add() - 添加单个元素
 fruits = {"apple", "banana"}
-print(f"初始集合: {fruits}")
+# print(f"初始集合: {fruits}")
 # fruits.add("orange")
 # print(f"add('orange') 后: {fruits}")
 # fruits.add("apple")  # 添加已存在元素，无效果
 # print(f"add('apple') 后（无变化）: {fruits}")
 
 # # update() - 批量添加：传入列表、集合、字符串、字典等任意可迭代对象
-fruits.update(["grape", "mango"])
-print(f"update(['grape', 'mango']) 后: {fruits}")
-fruits.update({"kiwi", "peach"})
-print(f"update({{'kiwi', 'peach'}}) 后: {fruits}")
-fruits.update("xy")  # 字符串按字符迭代，每个字符作为一个元素加入
-print(f"update('xy') 后: {fruits}")
-fruits.update({"pear": 1, "lemon": 2, "orange": 3})
-print(f"update({{'pear': 1, 'lemon': 2, 'orange': 3}}) 后: {fruits}")
+# fruits.update(["grape", "mango"])
+# print(f"update(['grape', 'mango']) 后: {fruits}")
+# fruits.update({"kiwi", "peach"})
+# print(f"update({{'kiwi', 'peach'}}) 后: {fruits}")
+# fruits.update("xy")  # 字符串按字符迭代，每个字符作为一个元素加入
+# print(f"update('xy') 后: {fruits}")
+# fruits.update({"pear": 1, "lemon": 2, "orange": 3})
+# print(f"update({{'pear': 1, 'lemon': 2, 'orange': 3}}) 后: {fruits}")
 
-# print()
+# # print()
 
 # # 五、集合的删除操作
 # print("=" * 36)
